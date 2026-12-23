@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f6f7fb;
+  color: #202334;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.container {
+  width: min(900px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border: 1px solid #0a0a0b;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 5px 20px rgba(30, 40, 70, 0.04);
+}
+
+.field {
+  width: 100%;
+  border: 1px solid #101112;
+  border-radius: 10px;
+  padding: 12px 14px;
+  outline: none;
+  background: white;
+}
+
+.field:focus {
+  border-color: #080809;
+  box-shadow: 0 0 0 3px rgba(101, 85, 245, 0.12);
+}
+
+.primary {
+  border: 0;
+  border-radius: 10px;
+  padding: 11px 18px;
+  background: #030304;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.link {
+  color: #6555f5;
+  text-decoration: none;
+}
+
+.muted {
+  color: #777d91;
+}
